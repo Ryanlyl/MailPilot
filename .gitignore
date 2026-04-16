@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.tmp/
+.vendor/
+.vendor_local/
+deps/
+mailpilot.egg-info/
+secrets/

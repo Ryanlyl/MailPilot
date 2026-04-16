@@ -1,0 +1,47 @@
+[
+  {
+    "id": "mail-001",
+    "thread_id": "thread-001",
+    "sender": "ops@northwind.io",
+    "recipients": ["me@example.com"],
+    "subject": "URGENT: Payroll approval blocked by production bug",
+    "body": "Hi team,\nOur payroll workflow is blocked by a production bug and we need your response ASAP. Please review the error report and approve the hotfix before 5:00 PM today.\nThanks.",
+    "received_at": "2026-04-16T08:30:00+08:00"
+  },
+  {
+    "id": "mail-002",
+    "thread_id": "thread-002",
+    "sender": "pm@acme.com",
+    "recipients": ["me@example.com"],
+    "subject": "Schedule review for Q2 launch",
+    "body": "Can we schedule a review meeting on 2026-04-18 14:00 via Zoom?\nPlease confirm whether that time works for you.",
+    "received_at": "2026-04-16T09:15:00+08:00"
+  },
+  {
+    "id": "mail-003",
+    "thread_id": "thread-003",
+    "sender": "digest@industryweekly.com",
+    "recipients": ["me@example.com"],
+    "subject": "Weekly update: AI and finance digest",
+    "body": "Here is your weekly update. You can unsubscribe any time from this newsletter and read the full digest online.",
+    "received_at": "2026-04-15T18:10:00+08:00"
+  },
+  {
+    "id": "mail-004",
+    "thread_id": "thread-004",
+    "sender": "finance@vendor.com",
+    "recipients": ["me@example.com"],
+    "subject": "Invoice follow-up for March services",
+    "body": "Hello,\nPlease review the invoice and confirm the payment timeline this week.\nBest regards.",
+    "received_at": "2026-04-15T11:45:00+08:00"
+  },
+  {
+    "id": "mail-005",
+    "thread_id": "thread-005",
+    "sender": "talent@startup.cn",
+    "recipients": ["me@example.com"],
+    "subject": "Interview call tomorrow at 10:30 AM",
+    "body": "Thanks for your application. We would like to arrange an interview call tomorrow at 10:30 AM. Please reply to confirm availability.",
+    "received_at": "2026-04-16T07:50:00+08:00"
+  }
+]
